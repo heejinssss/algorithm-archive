@@ -13,5 +13,5 @@ def solution(stack1, stack2):
 	if func_c(stack1):
 		func_a(stack2)
 
-	answer = func_[[(guide-anchor):(빈칸)]]([[(guide-anchor):(빈칸)]])
+	answer = func_[[(guide-anchor):(빈칸)]]([[(guide-anchor):(빈칸)]]) # 수정 필요
 	return answer
