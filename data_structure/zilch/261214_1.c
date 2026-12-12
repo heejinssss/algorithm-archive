@@ -1,5 +1,5 @@
 #include <stdio.h>
-ing g;
+int g;
 void count(void) {
     static int s;
     int k = 0;
